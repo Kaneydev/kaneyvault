@@ -1,21 +1,67 @@
-# KaneyVault
+#KaneyVault
 
-Offline-first notes, code snippets, file library and learning tracker. Plain HTML, CSS and JavaScript.
+Your knowledge. Your resources. Your workspace. Always accessible.
 
-## Deploy (GitHub Pages)
-1. Create a public repository named `kaneyvault`.
-2. Upload all these files to the root of the repository (not inside a folder).
-3. Settings → Pages → Deploy from a branch → `main`, `/ (root)` → Save.
-4. Open `https://YOUR-USERNAME.github.io/kaneyvault/` in Chrome on Android.
-5. Chrome menu → Add to Home screen → Install.
+KaneyVault is an offline-first personal productivity workspace built with HTML, CSS, and JavaScript.
 
-## Before going to town
-- Open the app once while online.
-- Add your PDFs and docs in Library.
-- Turn on airplane mode and check that everything opens.
+It helps you organize knowledge, save useful resources, manage code snippets, and track your learning progress — even when you're offline.
 
-## Updating
-Change `kaneyvault-v1` in `sw.js` (v2, v3...) with every update. Reopen the app twice while online.
+---
 
-## Backup
-Settings → Export all data. Clearing browser data deletes your vault.
+✨ Features
+
+- Notes — Create and organize personal notes.
+- Code Snippets — Save and manage reusable code snippets.
+- Resource Library — Keep documents and learning materials accessible.
+- Learning Tracker — Monitor learning goals and study progress.
+- Offline Access — Access supported application features and previously saved resources without an internet connection.
+- Local Storage — Keep your data stored locally on your device.
+
+🛠️ Technology Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- IndexedDB
+- Service Workers
+- Progressive Web App (PWA)
+
+🚀 Getting Started
+
+Access KaneyVault
+
+Visit the live application:
+
+"Open KaneyVault" (https://kaneydev.github.io/kaneyvault/)
+
+For the best experience, open it in Chrome on Android and install it as a Progressive Web App (PWA).
+
+🔒 Privacy and Data
+
+KaneyVault is designed around local-first data storage.
+
+Your locally stored information stays in your browser's storage on your device.
+
+«Important: Clearing browser or application data may permanently erase your vault. Export your data regularly using the backup functionality.»
+
+📌 Project Status
+
+KaneyVault is an evolving personal project.
+
+Its initial version focuses on offline accessibility, personal knowledge management, and learning productivity.
+
+Future improvements will be guided by real-world usage and practical needs.
+
+🤝 Contributing
+
+Suggestions, bug reports, and ideas for improvement are welcome.
+
+📄 License
+
+No open-source license has been assigned yet. All rights are reserved by the copyright holder unless a license is added.
+
+---
+
+<p align="center">
+  <strong>Built to keep learning, creating, and making progress — anywhere.</strong>
+</p>
