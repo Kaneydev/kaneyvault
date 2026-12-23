@@ -1,6 +1,6 @@
 const view = document.querySelector('#view');
 
-// ---------- helpers ----------
+// -- helpers --
 // Builds elements safely: user text is never treated as HTML.
 function el(tag, props = {}, ...children) {
   const node = Object.assign(document.createElement(tag), props);
@@ -33,7 +33,7 @@ function searchList(items, render) {
   return [box, list];
 }
 
-// ---------- pages ----------
+// ---pages ---
 const linkCard = (item, route) => el('a', { className: 'card', href: `#${route}/${item.id}` },
   el('strong', { textContent: item.title || 'Untitled' }),
   muted([item.tags, new Date(item.updated).toLocaleDateString()].filter(Boolean).join(' · ')));
@@ -183,7 +183,7 @@ async function learn() {
   ];
 }
 
-// ---------- backup ----------
+// -- backup ---
 const toDataUrl = blob => new Promise((resolve, reject) => {
   const r = new FileReader();
   r.onload = () => resolve(r.result);
@@ -238,7 +238,7 @@ async function settings() {
   ];
 }
 
-// ---------- router ----------
+// --router -
 const pages = {
   home, library, learn, settings,
   notes: id => writing('note', 'notes', id),
