@@ -1,4 +1,4 @@
-// Change the version number every time you update any file.
+// version number.
 const CACHE = 'kaneyvault-v1';
 const FILES = ['./', 'index.html', 'style.css', 'db.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
@@ -8,14 +8,14 @@ self.addEventListener('install', event => {
     .then(() => self.skipWaiting()));
 });
 
-// Only remove old KaneyVault caches, not those of your other GitHub Pages sites.
+// to remove old KaneyVault caches
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys()
     .then(keys => Promise.all(keys.filter(k => k.startsWith('kaneyvault-') && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
-// Cache first: opens instantly, with or without internet.
+// Cache first: to open instantly, with or without internet.
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET' || !event.request.url.startsWith(self.registration.scope)) return;
   event.respondWith(caches.open(CACHE)
